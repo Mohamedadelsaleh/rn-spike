@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "RN Spike",
+    "slug": "rn-spike",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0C0C0D",
+    "android": {
+      "package": "com.mohamedadel.rnspike",
+      "versionCode": 1
+    }
+  }
+}
